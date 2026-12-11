@@ -1,16 +1,58 @@
-Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+                    GNU GENERAL PUBLIC LICENSE
+                       Version 3, 29 June 2007
 
-Copyright (c) 2025 MrSniffer
+ Copyright (C) 2025 MrSniffer (https://github.com/SniffHaus)
 
-You are free to:
-  Share — copy and redistribute the material in any medium or format.
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
 
-Under the following terms:
-  Attribution   — You must give appropriate credit to MrSniffer.
-  NonCommercial — You may not use the material for commercial purposes.
-  NoDerivatives — You may not modify, transform, or build upon the material.
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ GNU General Public License for more details.
 
-No additional restrictions — You may not apply legal terms or technological
-measures that legally restrict others from doing anything this license permits.
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see <https://www.gnu.org/licenses/>.
 
-Full license text: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+─────────────────────────────────────────────────────────────────────
+
+                    FULL LICENSE TEXT
+
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
+
+                            Preamble
+
+  The GNU General Public License is a free, copyleft license for
+software and other kinds of works.
+
+  When we speak of free software, we are referring to freedom, not
+price. Our General Public Licenses are designed to make sure that you
+have the freedom to distribute copies of free software (and charge for
+them if you wish), that you receive source code or can get it if you
+want it, that you can change the software or distribute these copies
+under the same terms, and that you know you can do these things.
+
+  To protect your rights, we need to prevent others from denying you
+these rights or trying to get you to trade away the rights. Therefore,
+you have certain responsibilities if you distribute copies of the
+software, or if you modify it: responsibilities to respect the freedom
+of others.
+
+  For example, if you distribute copies of such a program, whether
+gratis or for a fee, you must pass on to the same freedoms to the
+recipients. You must make sure that they, too, receive or can get the
+source code. And you must show them these terms so they know their
+rights.
+
+  Developers that use the GNU GPL protect your rights with two steps:
+(1) assert copyright on the software, and (2) offer you this License
+giving you legal permission to copy, distribute and/or modify it.
+
+  For the full license text, see: https://www.gnu.org/licenses/gpl-3.0.txt

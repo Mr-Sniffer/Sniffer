@@ -91,9 +91,9 @@ python3 sniffer.py --update
 
 ## License
 
-This project is licensed under **CC BY-NC-ND 4.0**.  
-You may use and share it freely with attribution.  
-Modification and commercial use are **not permitted**.
+This project is licensed under the **GNU General Public License v3.0**.  
+You are free to use, modify, and distribute this tool — but any derivative  
+work must also be released under GPL v3. See [LICENSE](LICENSE) for details.
 
 ---
 
