@@ -1,7 +1,6 @@
 # 🔍 Sniffer
 
-**GTFOBins-powered privilege escalation scanner.**  
-Paste your `find`, `sudo -l`, or `getcap` output — Sniffer matches vulnerable binaries and shows ready-to-use exploit payloads instantly.
+**Drop your SUID output. Walk out with payloads.**
 
 ---
 
