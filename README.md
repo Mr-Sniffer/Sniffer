@@ -1,6 +1,6 @@
 # 🔍 Sniffer
 
-**Drop your SUID output. Walk out with payloads.**
+**Sniffer is a simple and easy tool to get payload from binary output to gain root.**
 
 ---
 
